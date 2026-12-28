@@ -1,6 +1,7 @@
-https://api.livehindustan.com/feeds/rss/haryana/gurugram/rssfeed.xml
-https://api.livehindustan.com/feeds/rss/haryana/faridabad/rssfeed.xml
-https://www.bhaskar.com/rss-v1--category-1742.xml
-https://feeds.feedburner.com/ndtvnews-india-news
-https://news.google.com/rss/search?q=delhi+ncr+india&hl=en-IN&gl=IN&ceid=IN:en
+# Delhi/NCR Auto News Feeds
 https://www.rushlane.com/feed
+https://www.autocarindia.com/rss/news
+https://www.zigwheels.com/rss/news
+https://www.cardekho.com/rss/news.xml
+https://news.google.com/rss/search?q=Delhi+car+launch+price&hl=en-IN&gl=IN&ceid=IN:en
+https://news.google.com/rss/search?q=Delhi+bike+2026+top+selling&hl=en-IN&gl=IN&ceid=IN:en
