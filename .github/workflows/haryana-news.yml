@@ -1,0 +1,25 @@
+name: NCR Vehicle News Feed
+
+on:
+  schedule:
+    - cron: '30 0 * * *'   # 6 AM IST
+    - cron: '30 6 * * *'   # 12 PM IST
+    - cron: '0 12 * * *'   # 5:30 PM IST
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python rewrite_feed.py
+        env:
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          CATEGORY_ID: ${{ secrets.CATEGORY_ID_Auto & EV News }}
