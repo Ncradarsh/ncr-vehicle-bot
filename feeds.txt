@@ -1,0 +1,6 @@
+https://api.livehindustan.com/feeds/rss/haryana/gurugram/rssfeed.xml
+https://api.livehindustan.com/feeds/rss/haryana/faridabad/rssfeed.xml
+https://www.bhaskar.com/rss-v1--category-1742.xml
+https://feeds.feedburner.com/ndtvnews-india-news
+https://news.google.com/rss/search?q=delhi+ncr+india&hl=en-IN&gl=IN&ceid=IN:en
+https://www.rushlane.com/feed
