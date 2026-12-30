@@ -163,7 +163,10 @@ def render_news(d, original_url):
     
     source_name = d.get("source_name", "Auto Source")
     out.append(f'<div style="background:#f8f9fa;border-left:4px solid #1EA0C3;padding:10px;margin:14px 0;font-size:14px;">'
-               f'<b>Source:</b> {e(source_name)} — <a href="{e(original_url)}" target="_blank" rel="noopener">Read original report</a></div>')
+               f'<b>Source:</b> {e(source_name)} — <a href="{e(original_url)}" target="_blank" rel="noopener nofollow">Read original report</a></div>')
+
+    # ✅ YAHAN ADD KAREIN (source box ke baad, return se pehle)
+    out.append(f'<p style="font-size:14px;color:#555;margin-top:10px;">Edited by: <b>Adarsh Rao</b> | <a href="https://ncradarsh.com/about-us/">About the Author</a></p>')
     
     out.append('</div>')
     return "".join(out)
