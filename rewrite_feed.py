@@ -120,14 +120,16 @@ def collect_items():
     print(f"DEBUG: Total feeds loaded: {len(feeds)}")
     for feed in feeds:
         d = feedparser.parse(feed, agent=UA)
-        print(f"DEBUG: Feed {feed} entries: {len(d.entries)}")
+        print(f"DEBUG: Feed {feed} status: {d.bozo}, entries: {len(d.entries)}")
         for e in d.entries:
             if not e.get("link"): continue
+            if not is_fresh(e, hours=48): continue  # <-- YEH ADD KAREIN
             title = e.get("title", "")
-            if not is_auto_news(title): continue
+            print(f"DEBUG: Title seen: {title[:80]}")
             body = e.content[0].get("value", "") if e.get("content") else e.get("summary", "")
+            if not is_local_news(title, body): continue
             items.append((title, e.link, body))
-    print(f"DEBUG: Total auto items collected: {len(items)}")
+    print(f"DEBUG: Total items collected: {len(items)}")
     return items
 
 def parse_json(out):
