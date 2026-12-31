@@ -96,13 +96,13 @@ def save_seen(seen):
 
 def is_auto_news(title):
     t = title.lower()
-    keywords = [
+    auto_keywords = [
         "car", "bike", "suv", "sedan", "hatchback", "ev", "electric",
-        "launch", "price", "mileage", "engine", "motor", "auto",
+        "launch", "price", "mileage", "engine", "motor",
         "maruti", "hyundai", "tata", "mahindra", "honda", "toyota", "bajaj", "hero", "tvs", "royal enfield",
         "गाड़ी", "कार", "बाइक", "लॉन्च", "कीमत"
     ]
-    return any(k in t for k in keywords)
+    return any(k in t for k in auto_keywords)
 
 def fetch_page(url, fallback_html=""):
     page_html, src = "", ""
