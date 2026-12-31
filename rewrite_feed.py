@@ -136,7 +136,6 @@ def collect_items():
             print(f"DEBUG: Title seen: {title[:80]}")
             body = e.content[0].get("value", "") if e.get("content") else e.get("summary", "")
             if not is_auto_news(title): continue
-            if not is_local_news(title, body): continue
             items.append((title, e.link, body))
     print(f"DEBUG: Total items collected: {len(items)}")
     return items
