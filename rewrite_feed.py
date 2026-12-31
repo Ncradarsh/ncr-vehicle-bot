@@ -70,6 +70,14 @@ STRICT RULES:
 Source Text:
 """
 
+def is_fresh(entry, hours=48):
+    pub = entry.get("published_parsed") or entry.get("updated_parsed")
+    if not pub:
+        return True
+    pub_time = time.mktime(pub)
+    now = time.time()
+    return (now - pub_time) <= (hours * 3600)
+
 def read_lines(path):
     if not os.path.exists(path): return []
     with open(path, encoding="utf-8") as f:
