@@ -23,7 +23,7 @@ Automated local news fetcher, AI rewriter, and WordPress draft publisher for **T
 ## Repository Structure
 
 ```text
-ncr-haryana-bot/
+ncr-vehicle-bot/
 ├── .github/
 │   └── workflows/
 │       └── ncr-vehicle-news.yml
