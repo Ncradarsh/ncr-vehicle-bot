@@ -4,7 +4,7 @@ Automated local news fetcher, AI rewriter, and WordPress draft publisher for **T
 
 ## Features
 
-- Fetches local news from RSS feeds and official sources (Delhi, NCR, Haryana NCR).
+- Fetches local news from RSS feeds and official sources (Delhi NCR).
 - Filters relevant news using location keywords.
 - Rewrites articles in simple Hindi/English mix using Gemini AI (without copying original content).
 - Automatically adds source attribution and original link.
@@ -26,7 +26,7 @@ Automated local news fetcher, AI rewriter, and WordPress draft publisher for **T
 ncr-haryana-bot/
 ├── .github/
 │   └── workflows/
-│       └── haryana-news.yml
+│       └── ncr-vehicle-news.yml
 ├── feeds.txt
 ├── requirements.txt
 ├── rewrite_feed.py
